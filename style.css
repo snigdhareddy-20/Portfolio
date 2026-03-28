@@ -1,0 +1,105 @@
+/* General Styles */
+body {
+    margin: 0;
+    padding: 0 10%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #D65EA1;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li {
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Hero Section Layout */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70vh;
+}
+
+/* Text Content */
+.hero-text h4 {
+    color: #B590BB;
+    font-weight: 400;
+    font-size: 1.5rem;
+    margin-bottom: 0;
+}
+
+.hero-text h4 span {
+    font-weight: bold;
+    color: #333;
+}
+
+.hero-text h1 {
+    color: #D65EA1;
+    font-size: 3.5rem;
+    margin: 10px 0;
+}
+
+.hero-text p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.cta-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 12px 35px;
+    border: none;
+    border-radius: 50px; /* Pill shape */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-hire { background-color: #E88CB8; }
+.btn-resume { background-color: #D65EA1; }
+
+/* Profile Image */
+.hero-image {
+    position: relative;
+}
+
+.image-border {
+    width: 350px;
+    height: 350px;
+    border: 5px solid #333; /* Dark circular border */
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    filter: grayscale(100%); /* Keeps the B&W look */
+}
